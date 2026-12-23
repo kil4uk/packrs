@@ -9,15 +9,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/qqqwv72/packrs/actions/workflows/ci.yml"><img src="https://github.com/qqqwv72/packrs/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/qqqwv72/packrs/releases/latest"><img src="https://img.shields.io/github/v/release/qqqwv72/packrs" alt="Release"></a>
+  <a href="https://github.com/kil4uk/packrs/actions/workflows/ci.yml"><img src="https://github.com/kil4uk/packrs/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/kil4uk/packrs/releases/latest"><img src="https://img.shields.io/github/v/release/kil4uk/packrs" alt="Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-006CC4" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/built%20with-Rust-1F2126" alt="Built with Rust">
 </p>
 
 ## Download
 
-Grab the latest Windows x64 binary from [**Releases**](https://github.com/qqqwv72/packrs/releases/latest):
+Grab the latest Windows x64 binary from [**Releases**](https://github.com/kil4uk/packrs/releases/latest):
 
 - `packrs-v0.2.0-windows-x64.exe` (~5.1 MB, single standalone executable, no installer required)
 - `SHA256SUMS.txt` (SHA-256 verification checksum)
